@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeVerse - 3D Anime & Donghua Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <div class="overlay">
+        <nav class="navbar">
+            <div class="logo">🎌 AnimeVerse</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="showcase.html" class="nav-link">Showcase</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1 class="title">Welcome to <span class="gradient-text">AnimeVerse</span></h1>
+            <p class="subtitle">Discover the Magic of Anime & Donghua</p>
+            <button class="cta-button" onclick="window.location.href='showcase.html'">Explore Now</button>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </div>
+
+    <section class="info-section">
+        <div class="content-wrapper">
+            <h2>Why AnimeVerse?</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="icon">🎬</div>
+                    <h3>Premium Anime</h3>
+                    <p>Access thousands of anime titles with stunning visuals</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🐉</div>
+                    <h3>Donghua Collection</h3>
+                    <p>Explore incredible Chinese animations and stories</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">✨</div>
+                    <h3>3D Experience</h3>
+                    <p>Immersive 3D animations bring content to life</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

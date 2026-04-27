@@ -1,0 +1,25 @@
+{
+  "name": "animeverse",
+  "version": "1.0.0",
+  "description": "A stunning 3D anime and donghua website with interactive animations",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "start-node": "node server.js",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "anime",
+    "donghua",
+    "3d",
+    "animation",
+    "three.js",
+    "interactive"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^r128"
+  },
+  "devDependencies": {}
+}
